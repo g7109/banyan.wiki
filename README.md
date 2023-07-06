@@ -5,7 +5,7 @@
 ### OS
 Linux only(preferably ubuntu 18.04)，windows and macOS are not supported.
 ### GCC version
-gcc7 or gcc8 for ubuntu 18.04, gcc9 or gcc11 for ubuntu 22.04 other versions of gcc will cause some compilation problems
+gcc7 or gcc8 for ubuntu 18.04, gcc9 for ubuntu 22.04 other versions of gcc will cause some compilation problems
 
 ## Build the project
 
